@@ -1,0 +1,37 @@
+{
+  "name": "MilkV DuoS",
+  "url": "",
+  "vendor": "Sophgo",
+  "build": {
+    "core": "sg200x",
+    "mcu": "sg200x",
+    "variant": "duos",
+    "board": "DUO_DEV",
+    "f_cpu": "25000000L",
+    "img_freq": "48m",
+    "partitions": "default",
+    "hwids": [["0x3346", "0x1009"]],
+    "tarch": "riscv64",
+    "target": "unknown",
+    "extra_flags": "-DDARDUINO_ARCH_SG200X",
+    "bootloader_addr": "0x0",
+    "start_addr": "0x9fe00000",
+    "image_size" : "0x200000",
+    "ldscript": "link.ld",
+    "defines": []
+  },
+  "frameworks": [
+    "arduino"
+  ],
+  "upload": {
+    "protocol": "burntool_py",
+    "flags": [],
+    "extra_flags": [],
+    "use_upload_port": false,
+    "wait_for_upload_port": false,
+  },
+  "serial": {
+    "disableDTR": true,
+    "disableRTS": true
+  }
+}
